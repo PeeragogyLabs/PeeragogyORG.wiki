@@ -10,12 +10,13 @@ then you should see the cursor move to the end of the file.
 Similarly, <kbd>Alt</kbd>-<kbd><</kbd> should move you to
 the beginning.
 
-So why did I say <kbd>Meta</kbd>   Well, to make it short, Emacs is old — so old that the
-keyboards *did* have Meta keys back then.
+So why did I say <kbd>Meta</kbd>?  Well, to make a long story short,
+Emacs is *old* — so old that the keyboards *did* have Meta keys on
+them back when it was created.
 
-Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for short) is your window
-to a whole world of commands.  I’ll leave my introduction to Emacs keys there, stopping with
-a few choice examples:
+Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for
+short) is your window to a whole world of commands.  I’ll leave my
+introduction to Emacs keys there, stopping with a few choice examples:
 
 | key                                                         | meaning                                                   |
 | -----------                                                 | -----------                                               |
@@ -41,6 +42,6 @@ a few choice examples:
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                               |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                              |
 
-(By the way Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
+(By the way, Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
 
 **Anyway, now that you’re finished reading this file you can switch back to the Home.org file.**
