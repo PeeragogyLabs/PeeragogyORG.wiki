@@ -41,9 +41,9 @@ And everyone is welcome...
 
 * Emacs
 
-‘Emacs’ stands for *Editor Macros*.  It is a program that you can use to
-write letters, code, or an entire book — that’s what we’ll be doing
-together.
+‘Emacs’ stands for *Editor Macros*, and it is the name of a computer
+program that you can use to write letters, code, or an entire book —
+that’s what we’ll be doing together.
 
 * Org Mode
 
