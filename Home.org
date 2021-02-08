@@ -43,6 +43,19 @@ This wiki page describes how to edit the /[[https://peeragogy.org/][Peeragogy Ha
 [[https://orgmode.org/][Org Mode]].  It will also explain what these terms mean, but feel free
 to have a look around before reading on!
 
+Also, keep in mind that it is entirely acceptable to contribute to the
+Peeragogy project without using any of the tools described here.  One
+of our [[https://lists.osuosl.org/pipermail/peeragogy-handbook/Week-of-Mon-20201130/000001.html][guidelines]] is that 
+
+#+begin_quote
+Newcomers should be easily able to jump into the project and start
+contributing using tools and methods that are familiar to them.
+#+end_quote
+
+So, if there are other tools you like better, feel free to use those
+instead!  Some further information about the various ways to
+participate in the Peeragogy is [[https://github.com/Peeragogy/peeragogy-handbook/wiki/Quickstart-guide][here]].
+
 * Emacs
 
 ‘Emacs’ stands for *Editor Macros*, and it is the name of a computer
