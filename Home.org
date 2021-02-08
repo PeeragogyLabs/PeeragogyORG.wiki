@@ -101,9 +101,8 @@ this.
 *Do you already have Emacs installed?*  If so you can skip ahead.
 #+end_quote
 
-Otherwise, how you install Emacs depends on your computer’s operating
-system — and also to some extent on your own background with text
-editors.
+How you install Emacs depends on your computer’s operating system —
+and also to some extent on your own background with text editors.
 
 - If your operating system is GNU/Linux or BSD, Emacs is probably available through your package manager. You can try:
  - On Debian-based systems :: =apt-get install emacs=
@@ -119,7 +118,7 @@ cool kids are doing it.
 * Install Org mode
 
 #+begin_quote
-You can skip this step — ever since 2006, Emacs comes with Org mode
+*You can skip this step* — ever since 2006, Emacs comes with Org mode
 pre-installed!
 #+end_quote
 
