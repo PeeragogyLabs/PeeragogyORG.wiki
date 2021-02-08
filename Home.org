@@ -136,6 +136,7 @@ emacs Home.org
 
 *③ Add your name at the bottom of the page*
 
+#+begin_src markdown
 To navigate to the end of the page you should type
 @@html:<kbd>Meta</kbd>@@-@@html:<kbd>x</kbd>@@ @@html:<kbd>></kbd>@@.
 
@@ -149,6 +150,7 @@ Similarly, @@html:<kbd>Alt</kbd>@@-@@html:<kbd>x</kbd>@@ @@html:<kbd><</kbd>@@ s
 the beginning.
 
 So why did I say @@html:<kbd>Meta</kbd>@@-@@html:<kbd>x</kbd>@@?  (Or M-x for short?)
+#+end_src
 
 Well, to make a long story short, Emacs is old.  When it was first
 written, keyboards /did/ have a Meta key on them.  So, rather than
