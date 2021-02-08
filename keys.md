@@ -17,5 +17,11 @@ Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for short) is
 to a whole world of commands.  I’ll leave my introduction to Emacs keys there, stopping with
 a few choice examples:
 
-|<kbd>M</kbd>-<kbd>x</kbd> help-with-tutorial <kbd>RET</kbd>| more guidance|
-|<kbd>C</kbd>-<kbd>g</kbd> | Stop entering a command (C stands for Control)|
+| key                                                         | meaning                                                   |
+| -----------                                                 | -----------                                               |
+| <kbd>M</kbd>-<kbd>x</kbd> help-with-tutorial <kbd>RET</kbd> | Start a helpful tutorial with lots more guidance          |
+| <kbd>C</kbd>-<kbd>g</kbd>                                   | Stop entering a command (<kbd>C</kbd> stands for Control) |
+| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>s</kbd>        | Save                                                      |
+| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>c</kbd>        | Quit                                                      |
+| <kbd>C</kbd>-<kbd>k</kbd>                                   | Cut text                                                  |
+| <kbd>C</kbd>-<kbd>y</kbd>                                   | Paste text                                                |
