@@ -34,10 +34,13 @@ a few choice examples:
 | <kbd>M</kbd>-<kbd>b</kbd>                                   | Move backward one word                                    |
 | <kbd>C</kbd>-<kbd>v</kbd>                                   | Scroll up                                                 |
 | <kbd>M</kbd>-<kbd>v</kbd>                                   | Scroll down                                               |
+| <kbd>C</kbd>-<kbd>Space</kbd                                | Place a mark (then move the cursor to mark a region)      |
+| <kbd>M</kbd>-<kbd>w</kbd                                    | Copy the marked region                                    |
+| <kbd>C</kbd>-<kbd>w</kbd                                    | Cut the marked region                                     |
+| <kbd>C</kbd>-<kbd>g</kbd> <kbd>C</kbd>-<kbd>g</kbd>         | Clears the marked region                                  |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                               |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                              |
 
-(By the way Doom Emacs has a rather different set of bindings, so if
-you’re using that, you can ignore most of what I just said!)
+(By the way Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
 
 **Anyway, now that you’re finished reading this file you can switch back to the Home.org file.**
