@@ -136,22 +136,6 @@ emacs Home.org
 
 *③ Add your name at the bottom of the page*
 
-#+begin_src markdown
-To navigate to the end of the page you should type
-@@html:<kbd>Meta</kbd>@@-@@html:<kbd>x</kbd>@@ @@html:<kbd>></kbd>@@.
-
-OK, this is getting a bit /Meta/... I mean, your keyboard probably
-doesn’t actually have a Meta key on it.  Nevertheless if you try
-@@html:<kbd>Alt</kbd>@@-@@html:<kbd>x</kbd>@@ @@html:<kbd>></kbd>@@ (that’s @@html:<kbd>Alt</kbd>@@ and
-@@html:<kbd>x</kbd>@@ together, followed by @@html:<kbd>Shift</kbd>@@ and @@html:<kbd>.</kbd>@@
-together) you should see the cursor move to the end of the file.
-
-Similarly, @@html:<kbd>Alt</kbd>@@-@@html:<kbd>x</kbd>@@ @@html:<kbd><</kbd>@@ should move you to
-the beginning.
-
-So why did I say @@html:<kbd>Meta</kbd>@@-@@html:<kbd>x</kbd>@@?  (Or M-x for short?)
-#+end_src
-
 Well, to make a long story short, Emacs is old.  When it was first
 written, keyboards /did/ have a Meta key on them.  So, rather than
 change the name of the internal command, Emacs just adapted.  Or
