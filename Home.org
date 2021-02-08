@@ -58,4 +58,4 @@ Here’s Org mode’s “social card”:
 #+attr_html: :width 500px
 #+CAPTION: ‘Organize your life in plain text’
 #+NAME:   fig:org-mode-social-card
-[[https://raw.githubusercontent.com/wiki/PeeragogyLabs/PeeragogyORG/social-card.png]]
+[[social-card.png]]
