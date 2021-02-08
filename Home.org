@@ -41,9 +41,9 @@ And everyone is welcome...
 
 * Emacs
 
-/Emacs/ stands for *Editor Macros*.  It’s a program that you can use to
-write letters, code, or an entire book — that’s what we’ll be doing
-together.
+/Emacs/ is a program that you can use to write letters, code, or an
+entire book — that’s what we’ll be doing together.  By the way,
+‘Emacs’ stands for *Editor Macros*.
 
 * Org Mode
 
@@ -52,10 +52,18 @@ can use it to organise things as an outline, or as an agenda, or in a
 wiki and probably some other ways that I forgot.  Once things are
 organised, it’s much easier to work with them, don’t you agree?
 
-* Let’s put these things together
+* Quick demo
 
 Here’s Org mode’s “social card”:
 #+attr_html: :width 500px
 #+CAPTION: ‘Organize your life in plain text’
 #+NAME:   fig:org-mode-social-card
 [[social-card.png]]
+
+And here’s what all of that looks like when I’m editing this file in
+Org mode inside Emacs:
+
+#+attr_html: :width 500px
+#+CAPTION: ‘Demonstrate editing inside Emacs’
+#+NAME:   fig:org-mode-screenshot
+[[screenshot.png]]
