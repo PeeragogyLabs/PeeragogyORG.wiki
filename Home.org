@@ -223,7 +223,7 @@ file /inside your terminal/:
 emacs -nw Home.org 
 #+end_src
 
-In step ④, you could have run *M*-*x* =shell= *RET* to create a shell buffer
+In step ④, you could have run *M-x* =shell= *RET* to create a shell buffer
 inside Emacs, and evaluated the git commands from that buffer.  That
 way, you wouldn’t have had to quit Emacs to make your commit.
 
@@ -254,17 +254,17 @@ exists) and add the following code at the top:
 (require 'use-package)
 #+end_src
 
-Now type *M*-*x* =eval-buffer= *RET*.  This will enable your Emacs to load
+Now type *M-x* =eval-buffer= *RET*.  This will enable your Emacs to load
 extension packages.
 
 * Install Org Roam
 
-Type *M*-*x* =package-install= *RET* =org-roam= *RET*.  This adds an extension to
+Type *M-x* =package-install= *RET* =org-roam= *RET*.  This adds an extension to
 Org Mode that makes it easier to organize things as a wiki.
 
 While you’re at it:
 
-Type *M*-*x* =package-install= *RET* =org-roam-server= *RET*.  This adds an
+Type *M-x* =package-install= *RET* =org-roam-server= *RET*.  This adds an
 extension to Org Mode that allows you to visualize the wiki as a
 graph.
 
@@ -287,7 +287,7 @@ The first time you open one of these files a message will pop up
 asking you if you want to accept some possibly-unsafe settings.  Don’t
 worry, it’s fine.  Hit =!= to confirm this once and for all.
 
-Now you can run commands like *M*-*x* =org-roam-find-file= *RET*.
+Now you can run commands like *M-x* =org-roam-find-file= *RET*.
 
 ** Comment
 
@@ -301,11 +301,11 @@ speed things up further.
 (define-key org-mode-map (kbd "C-c n i") #'org-roam-insert)
 #+end_src
 
-You can eval these with *M*-*x* =eval-buffer= *RET* again, or mark the
-appropriate region and run *M*-*x* =eval-region= *RET*.
+You can eval these with *M-x* =eval-buffer= *RET* again, or mark the
+appropriate region and run *M-x* =eval-region= *RET*.
 
 From here on I’ll assume you have these bindings available.  So, try
-*C*-*c* =n= =f= to find one of the files.  Let’s have a look at =scrapbook.org=
+*C-c* =n= =f= to find one of the files.  Let’s have a look at =scrapbook.org=
 (which just shows up as “Scrapbook” on the Org Roam file list).
 
 * Anatomy of an Org Mode buffer
@@ -337,8 +337,8 @@ adding this code to Emacs’s initialization file and evaluating it:
 
 ** Comment
 
-By the way, you can also evaluate code by typing *M*-*:* =(+ 1 1)= *RET* — to
-evaluate 1+1 — and *M*-*:* *C*-*y* *RET* — to evaluate whatever code you might
+By the way, you can also evaluate code by typing *M-:* =(+ 1 1)= *RET* — to
+evaluate 1+1 — and *M-:* *C-y* *RET* — to evaluate whatever code you might
 have copied and ready to paste in.
 
 #+begin_quote
