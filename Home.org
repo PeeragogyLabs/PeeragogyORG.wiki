@@ -40,7 +40,8 @@ And everyone is welcome...
 #+end_src
 
 This wiki page describes how to edit the /[[https://peeragogy.org/][Peeragogy Handbook]]/ in [[https://www.gnu.org/software/emacs/][Emacs]]’s
-[[https://orgmode.org/][Org Mode]].
+[[https://orgmode.org/][Org Mode]].  It will also explain what these terms mean, but feel free
+to have a look around before reading on!
 
 * Emacs
 
