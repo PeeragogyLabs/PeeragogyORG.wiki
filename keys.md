@@ -10,4 +10,6 @@ together) you should see the cursor move to the end of the file.
 Similarly, <kbd>Alt</kbd>-<kbd>x</kbd> <kbd><</kbd> should move you to
 the beginning.
 
-So why did I say <kbd>Meta</kbd>-<kbd>x</kbd>?  (Or **M-x** for short?)
+So why did I say <kbd>Meta</kbd>-<kbd>x</kbd>?  (Or **M-x** for
+short?)  Well, to make it short, Emacs is old — so old that the
+keyboards *did* have Meta keys back then.
