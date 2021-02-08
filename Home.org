@@ -134,9 +134,36 @@ cd PeeragogyORG.wiki
 emacs Home.org
 #+end_src
 
-*③ Add your name at the bottom of the page*
+*③ Find another file*
 
-Well, to make a long story short, Emacs is old.  When it was first
-written, keyboards /did/ have a Meta key on them.  So, rather than
-change the name of the internal command, Emacs just adapted.  Or
-something like that.
+Open the file =keys.md= for a quick introduction to some of the keys
+that you use in Emacs.  To do this, type *Control* + *x*, followed by
+*Control* + *f*, followed by =keys.md= and then *Return*.  You’ll come back
+here when you’re done.
+
+*④ Edit this file*
+
+Once you’ve gotten this far you should be able to edit this file.
+
+You can start by adding your name to the list of signatories below the
+following statement (this gives maximal permissions to others to reuse
+any changes you make to the PeeragogyOrg Wiki).
+
+#+begin_quote
+I hereby waive all copyright and related or neighboring rights
+together with all associated claims and causes of action with respect
+to this work to the extent possible under the law.
+
+— Joseph Corneli
+#+end_quote
+
+*④ Save and upload*
+
+Remember the instructions on how to save files from =keys.md=?
+
+Save this file, then commit your changes with git, and upload.
+
+#+begin_src 
+git commit -a -m "signed waiver"
+git push
+#+end_src

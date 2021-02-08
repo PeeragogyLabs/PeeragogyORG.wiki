@@ -25,3 +25,19 @@ a few choice examples:
 | <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>c</kbd>        | Quit                                                      |
 | <kbd>C</kbd>-<kbd>k</kbd>                                   | Cut text                                                  |
 | <kbd>C</kbd>-<kbd>y</kbd>                                   | Paste text                                                |
+| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                 |
+| <kbd>C</kbd>-<kbd>p</kbd>                                   | Previous line                                             |
+| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                 |
+| <kbd>C</kbd>-<kbd>f</kbd>                                   | Move forward                                              |
+| <kbd>C</kbd>-<kbd>b</kbd>                                   | Move backward                                             |
+| <kbd>M</kbd>-<kbd>f</kbd>                                   | Move forward one word                                     |
+| <kbd>M</kbd>-<kbd>b</kbd>                                   | Move backward one word                                    |
+| <kbd>C</kbd>-<kbd>v</kbd>                                   | Scroll up                                                 |
+| <kbd>M</kbd>-<kbd>v</kbd>                                   | Scroll down                                               |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                               |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                              |
+
+(By the way Doom Emacs has a rather different set of bindings, so if
+you’re using that, you can ignore most of what I just said!)
+
+**Anyway, now that you’re finished reading this file you can switch back to the Home.org file.**
