@@ -59,16 +59,15 @@ participate in the Peeragogy is [[https://github.com/Peeragogy/peeragogy-handboo
 * Emacs
 
 ‘Emacs’ stands for *Editor Macros*, and it is the name of a computer
-program that you can use to write letters, code, or an entire book —
-that’s what we’ll be doing together.
+program that you can use to write letters, code, or an entire book.
+We’re using Emacs along with other free software tools to edit the
+mainline version of the /Peeragogy Handbook/ (4th Ed.).
 
 * Org Mode
 
 /Org mode/ is a ‘mode’ of Emacs that is used for organising things!  You
 can use it to organise things into an outline, or into an agenda, or
-into a wiki — and probably in some other ways that I forgot.  Once
-things are organised, it’s much easier to work with them, don’t you
-agree?
+into a wiki — and probably in some other ways that I forgot.
 
 #+begin_quote
 /“Those who love peace must learn to organize as effectively as those who love war.”/ — Martin Luther King Jr.
