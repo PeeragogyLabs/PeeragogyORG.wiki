@@ -146,8 +146,11 @@ here when you’re done.
 Once you’ve gotten this far you should be able to edit this file.
 
 You can start by adding your name to the list of signatories below the
-following statement (this gives maximal permissions to others to reuse
-any changes you make to the PeeragogyOrg Wiki).
+following statement. *This gives maximal permissions to others to
+reuse any changes you make to the PeeragogyOrg Wiki.*
+
+We will also ask you to sign a similar waiver for any changes you make
+to the Peeragogy Handbook itself, in just a bit.
 
 #+begin_quote
 I hereby waive all copyright and related or neighboring rights
@@ -167,3 +170,5 @@ Save this file, then commit your changes with git, and upload.
 git commit -a -m "signed waiver"
 git push
 #+end_src
+
+See, that wasn’t so hard? 
