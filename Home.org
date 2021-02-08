@@ -68,7 +68,9 @@ Org mode inside Emacs:
 #+NAME:   fig:org-mode-screenshot
 [[screenshot.png]]
 
-Yes, this file is an ‘Org mode’ file!  Now it’s your turn.
+Yes, this file is an ‘Org mode’ file!
+
+Now it’s your turn to edit it.  We will break that down into a few steps.
 
 * Install Emacs
 
