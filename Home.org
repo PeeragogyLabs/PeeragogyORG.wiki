@@ -205,31 +205,33 @@ to this work to the extent possible under the law.
 
 *④ Save and upload*
 
-Remember the instructions on how to save files from =keys.md=?
+Remember the instructions on how to save files and quit Emacs from =keys.md=?
 
-Save this file, then commit your changes with git, and upload.
+Save this file, quit Emacs, then commit your changes with git, and upload.
 
 #+begin_src 
 git commit -a -m "signed waiver"
 git push
 #+end_src
 
-See, that wasn’t so hard? 
-
 ** Comment
 
 In step ② above, you could have run this command instead to edit the
-file inside your terminal:
+file /inside your terminal/:
 
 #+begin_src 
 emacs -nw Home.org 
 #+end_src
 
-* Edit your Emacs initialization file
+In step ④, you could have run *M*-*x* =shell= *RET* to create a shell buffer
+inside Emacs, and evaluated the git commands from that buffer.  That
+way, you wouldn’t have had to quit Emacs to make your commit.
+
+* Edit the Emacs initialization file
 
 If you’ve been using Emacs for a while, you may already have an
 initialization file.  It might be called =~/.emacs= or
-=~/.emacs.d/init.el=.  For now, we will assume you’re starting fresh.
+=~/.emacs.d/init.el=.
 
 Open whichever of these two files you prefer (or whichever one already
 exists) and add the following code at the top:
@@ -252,8 +254,8 @@ exists) and add the following code at the top:
 (require 'use-package)
 #+end_src
 
-Now type *M*-*x* =eval-buffer= *RET*.  This will enable your Emacs to lead
-extensions.
+Now type *M*-*x* =eval-buffer= *RET*.  This will enable your Emacs to load
+extension packages.
 
 * Install Org Roam
 
@@ -283,9 +285,11 @@ appropriately.
 
 The first time you open one of these files a message will pop up
 asking you if you want to accept some possibly-unsafe settings.  Don’t
-worry, it’s fine.  Hit ! to confirm them once and for all.
+worry, it’s fine.  Hit =!= to confirm this once and for all.
 
 Now you can run commands like *M*-*x* =org-roam-find-file= *RET*.
+
+** Comment
 
 You can add some “bindings” to your Emacs initialization file that
 speed things up further.
@@ -297,4 +301,52 @@ speed things up further.
 (define-key org-mode-map (kbd "C-c n i") #'org-roam-insert)
 #+end_src
 
-You can eval these by
+You can eval these with *M*-*x* =eval-buffer= *RET* again, or mark the
+appropriate region and run *M*-*x* =eval-region= *RET*.
+
+From here on I’ll assume you have these bindings available.  So, try
+*C*-*c* =n= =f= to find one of the files.  Let’s have a look at =scrapbook.org=
+(which just shows up as “Scrapbook” on the Org Roam file list).
+
+* Anatomy of an Org Mode buffer
+
+One of the features of Org mode is that it allows you to fold sections
+in various ways.  Here are three views of the same file:
+
+#+attr_html: :width 500px
+#+CAPTION: ‘Demonstrate a folded Org Mode file’
+#+NAME:   fig:org-mode-folded
+[[folded.png]]
+
+#+attr_html: :width 500px
+#+CAPTION: ‘Demonstrate a semi-folded Org Mode file’
+#+NAME:   fig:org-mode-semi
+[[semi.png]]
+
+#+attr_html: :width 500px
+#+CAPTION: ‘Demonstrate an unfolded Org Mode file’
+#+NAME:   fig:org-mode-unfolded
+[[unfolded.png]]
+
+These are achieved by hitting *TAB* at the start of the buffer, after
+adding this code to Emacs’s initialization file and evaluating it:
+
+#+begin_src emacs-lisp
+(setq org-cycle-global-at-bob t)
+#+end_src
+
+** Comment
+
+By the way, you can also evaluate code by typing *M*-*:* =(+ 1 1)= *RET* — to
+evaluate 1+1 — and *M*-*:* *C*-*y* *RET* — to evaluate whatever code you might
+have copied and ready to paste in.
+
+#+begin_quote
+So far, this is just normal addition, even though it looks a little
+different, i.e., =(+ 1 1)= returns =2=.
+#+end_quote
+
+The difference between evaluating code ‘interactively’ like this and
+placing it in your init file is that the init file is loaded
+automatically each time Emacs starts (unless you expressly override
+that behaviour with a command-line argument! — but I digress).
