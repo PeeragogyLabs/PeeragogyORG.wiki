@@ -53,6 +53,10 @@ into a wiki — and probably in some other ways that I forgot.  Once
 things are organised, it’s much easier to work with them, don’t you
 agree?
 
+#+begin_quote
+/“Those who love peace must learn to organize as effectively as those who love war.”/ — Martin Luther King Jr.
+#+end_quote
+
 * Quick demo
 
 Here’s Org mode’s “social card”:
