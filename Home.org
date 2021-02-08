@@ -337,19 +337,19 @@ adding this code to Emacs’s initialization file and evaluating it:
 
 ** Comment
 
-By the way, you can also evaluate code by typing *M-:* (+ 1 1) *RET* — to
-evaluate 1+1 — and *M-:* *C-y* *RET* — to evaluate whatever code you might
-have copied and ready to paste in.
+By the way, you can also evaluate code by typing, e.g.,
+- *M-:* (+ 1 1) *RET* to compute the sum of 1+1, or
+- *M-:* *C-y* *RET* to evaluate whatever code you might have copied and ready to paste in, such as, just for example =(setq org-cycle-global-at-bob t)=.
 
 #+begin_quote
 So far, this is just normal addition, even though it looks a little
-different, i.e., =(+ 1 1)= returns =2=.
+different, i.e., =(+ 1 1)= evaluates to =2=.
 #+end_quote
 
-The difference between evaluating code ‘interactively’ like this and
-placing it in your init file is that the init file is loaded
-automatically each time Emacs starts (unless you expressly override
-that behaviour with a command-line argument! — but I digress).
+The difference between evaluating code ‘interactively’ and placing it
+in your init file is that the init file is loaded automatically each
+time Emacs starts (unless you expressly override that behaviour with a
+command-line argument! — but I digress).
 
 * *TODO* items
 
@@ -388,3 +388,31 @@ One of the benefits of using Org Mode is that it allows us to keep
 track of all our next steps in an organised way.  We already made an
 attempt to do that in our “[[https://dl.acm.org/doi/10.5555/3124497.3124531][Patterns of Peeragogy]]” paper — but now Org
 Mode can help us keep the next steps and patterns up to date.
+
+* Summary of current status
+
+Right now (as of 8 February, 2021), the Next Steps in our patterns
+need to be revised to match the current reality.  The last time they
+were given much attention was in 2015 or 2016!  I will try to give
+them all a once-over before 13 February, 2021, so that we have
+something more substantial to go on in the next [[https://exp2exp.github.io/erg][Emacs Research Group]]
+meeting.
+
+** Going forward
+
+We will want to do a better job of keeping our pattern catalogue up to
+date.  That means, paying more attention to the patterns that we spot,
+and keeping our TODO items organised.  We might want to use another
+Emacs package called [[https://github.com/zaeph/org-super-agenda][org-super-agenda]] to help with that.
+
+We also want to organize the rest of the /Handbook/ (not just the
+patterns, unless we ‘patternize’ the whole book!), and Org Mode, Org
+Roam, and Org Roam Server can be useful to that.  During this week I
+will try to add further details here about how to use these packages
+to their best effect.
+
+** Some words of caution
+
+You can develop bad repetitive strain injury using Emacs if you use it
+badly.  Do yourself a favour and get a good mid-to-top end ergonomic
+keyboard.  Mine has lasted 20 years at the time of writing.
