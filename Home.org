@@ -350,3 +350,8 @@ The difference between evaluating code ‘interactively’ like this and
 placing it in your init file is that the init file is loaded
 automatically each time Emacs starts (unless you expressly override
 that behaviour with a command-line argument! — but I digress).
+
+* TODO items
+
+In the second of the three pictures above, notice that *TODO* appears in
+a special color.
