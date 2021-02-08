@@ -353,5 +353,38 @@ that behaviour with a command-line argument! — but I digress).
 
 * *TODO* items
 
-In the second of the three pictures above, notice that *TODO* appears in
-a special color.
+In the second of the three pictures above, notice that TODO appears in
+a special color.  TODO items mean something special in Org Mode.  You
+can browse a list of all TODO items from across the /Handbook/ with a
+special command:
+
+Once again, add this code to your initialization file:
+
+#+begin_src emacs-lisp
+(defun org-scrum-board-peeragogy ()
+  (interactive)
+  (let ((org-agenda-files '("~/PeeragogyORG/src/")))
+    (org-scrum-board)))
+
+(global-set-key (kbd "C-c R") 'org-scrum-board-peeragogy)
+#+end_src
+
+or take it for a test-drive by evaluating it with *M-:*, or in yet
+another way which I’ll mention now.
+
+If you’re looking at this file (=Home.org=) in Emacs, you can evaluate a
+little section of code by placing your cursor just behind the final
+parenthesis in one of the expressions above and pressing *C-x* *C-e*.  If
+you do that for both of the top-level expressions above, you can then
+run *C-c* R to browse all the TODO items in something called the Org
+Agenda.
+
+In the Org Agenda window if you hit =E=, you’ll see some text expanding
+on the TODO items.
+
+* ‘Next Steps’ for the Peeragogy project
+
+One of the benefits of using Org Mode is that it allows us to keep
+track of all our next steps in an organised way.  We already made an
+attempt to do that in our “[[https://dl.acm.org/doi/10.5555/3124497.3124531][Patterns of Peeragogy]]” paper, but Org Mode
+can help us keep the patterns up to date.
