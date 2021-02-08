@@ -2,7 +2,7 @@
 
 Welcome to the PeeragogyORG wiki!
 
-A guide for the confused, the not-so-confused, and fully enlightened beings!
+A guide for the confused, the not-so-confused, and for fully enlightened beings!
 
 * Peeragogy
 
@@ -281,3 +281,5 @@ speed things up further.
 (define-key org-roam-mode-map (kbd "C-c n b") #'org-roam-switch-to-buffer)
 (define-key org-mode-map (kbd "C-c n i") #'org-roam-insert)
 #+end_src
+
+You can eval these by
