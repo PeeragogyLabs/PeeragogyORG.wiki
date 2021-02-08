@@ -6,6 +6,7 @@ A guide for the confused, the not-so-confused, as well as for fully enlightened 
 
 * Peeragogy
 
+#+OPTIONS: \n:t
 #+begin_quote
 You can make things together\\
 and make things happen together
@@ -38,6 +39,7 @@ and appreciation,
 
 And everyone is welcome...
 #+end_quote
+#+OPTIONS: \n:nil
 
 * Emacs
 
