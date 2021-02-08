@@ -416,3 +416,7 @@ to their best effect.
 You can develop bad repetitive strain injury using Emacs if you use it
 badly.  Do yourself a favour and get a good mid-to-top end ergonomic
 keyboard.  Mine has lasted 20 years at the time of writing.
+
+#+begin_quote
+/“Explanations come to an end somewhere.”/ — Ludwig Wittgenstein
+#+end_quote
