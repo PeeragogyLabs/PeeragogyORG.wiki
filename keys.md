@@ -18,29 +18,29 @@ Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for
 short) is your window to a whole world of commands.  I’ll leave my
 introduction to Emacs keys there, stopping with a few choice examples:
 
-| key                                                         | meaning                                                   |
-| -----------                                                 | -----------                                               |
-| <kbd>M</kbd>-<kbd>x</kbd> help-with-tutorial <kbd>RET</kbd> | Start a helpful tutorial with lots more guidance          |
-| <kbd>C</kbd>-<kbd>g</kbd>                                   | Stop entering a command (<kbd>C</kbd> stands for Control) |
-| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>s</kbd>        | Save                                                      |
-| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>c</kbd>        | Quit                                                      |
-| <kbd>C</kbd>-<kbd>k</kbd>                                   | Cut text                                                  |
-| <kbd>C</kbd>-<kbd>y</kbd>                                   | Paste text                                                |
-| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                 |
-| <kbd>C</kbd>-<kbd>p</kbd>                                   | Previous line                                             |
-| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                 |
-| <kbd>C</kbd>-<kbd>f</kbd>                                   | Move forward                                              |
-| <kbd>C</kbd>-<kbd>b</kbd>                                   | Move backward                                             |
-| <kbd>M</kbd>-<kbd>f</kbd>                                   | Move forward one word                                     |
-| <kbd>M</kbd>-<kbd>b</kbd>                                   | Move backward one word                                    |
-| <kbd>C</kbd>-<kbd>v</kbd>                                   | Scroll up                                                 |
-| <kbd>M</kbd>-<kbd>v</kbd>                                   | Scroll down                                               |
-| <kbd>C</kbd>-<kbd>Space</kbd>                               | Place a mark (then move the cursor to mark a region)      |
-| <kbd>M</kbd>-<kbd>w</kbd>                                   | Copy the marked region                                    |
-| <kbd>C</kbd>-<kbd>w</kbd>                                   | Cut the marked region                                     |
-| <kbd>C</kbd>-<kbd>g</kbd> <kbd>C</kbd>-<kbd>g</kbd>         | Clears the marked region                                  |
-| <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                               |
-| <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                              |
+| key                                                         | meaning                                                      |
+| -----------                                                 | -----------                                                  |
+| <kbd>M</kbd>-<kbd>x</kbd> help-with-tutorial <kbd>RET</kbd> | Start a helpful tutorial with lots more guidance             |
+| <kbd>C</kbd>-<kbd>g</kbd>                                   | Stop entering a command (<kbd>C</kbd> stands for Control)    |
+| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>s</kbd>        | Save                                                         |
+| <kbd>C</kbd>-<kbd>x</kbd>  <kbd>C</kbd>-<kbd>c</kbd>        | Quit                                                         |
+| <kbd>C</kbd>-<kbd>k</kbd>                                   | Cut text                                                     |
+| <kbd>C</kbd>-<kbd>y</kbd>                                   | Paste text                                                   |
+| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                    |
+| <kbd>C</kbd>-<kbd>p</kbd>                                   | Previous line                                                |
+| <kbd>C</kbd>-<kbd>n</kbd>                                   | Next line                                                    |
+| <kbd>C</kbd>-<kbd>f</kbd>                                   | Move forward                                                 |
+| <kbd>C</kbd>-<kbd>b</kbd>                                   | Move backward                                                |
+| <kbd>M</kbd>-<kbd>f</kbd>                                   | Move forward one word                                        |
+| <kbd>M</kbd>-<kbd>b</kbd>                                   | Move backward one word                                       |
+| <kbd>C</kbd>-<kbd>v</kbd>                                   | Scroll up                                                    |
+| <kbd>M</kbd>-<kbd>v</kbd>                                   | Scroll down                                                  |
+| <kbd>C</kbd>-<kbd>Space</kbd>                               | Place a mark (you can then move the cursor to mark a region) |
+| <kbd>M</kbd>-<kbd>w</kbd>                                   | Copy the marked region                                       |
+| <kbd>C</kbd>-<kbd>w</kbd>                                   | Cut the marked region                                        |
+| <kbd>C</kbd>-<kbd>g</kbd> <kbd>C</kbd>-<kbd>g</kbd>         | Clears the marked region                                     |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                                  |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                                 |
 
 (By the way, Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
 
