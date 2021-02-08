@@ -1,0 +1,5 @@
+Welcome to the PeeragogyORG wiki!
+
+Here is a guide for contributors assuming little-or-no background in Org Mode, Emacs, or Peeragogy.
+
+* Let's get started!
