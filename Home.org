@@ -131,7 +131,7 @@ cd PeeragogyORG.wiki
 #+end_src
 
 #+begin_src 
-emacs Home.org
+emacs Home.org &
 #+end_src
 
 *③ Find another file*
@@ -172,3 +172,12 @@ git push
 #+end_src
 
 See, that wasn’t so hard? 
+
+** Comment
+
+In step ② above, you could have run this command instead to edit the
+file inside your terminal:
+
+#+begin_src 
+emacs -nw Home.org 
+#+end_src
