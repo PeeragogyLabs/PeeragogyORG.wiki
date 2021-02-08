@@ -7,42 +7,42 @@ A guide for the confused, the not-so-confused, as well as for fully enlightened 
 * Peeragogy
 
 #+begin_quote
-/You can make things together/\\
-/and make things happen together/
+You can make things together\\
+and make things happen together
 
-/You can achieve more when you think together./
+You can achieve more when you think together.
 
-/When it comes to collaborative environments,/
+When it comes to collaborative environments,
 
-/if constructed the right way,/
+if constructed the right way,
 
-/And if working well,/
+And if working well,
 
-/it can really be 1+1=3 or 1+1=4/
+it can really be 1+1=3 or 1+1=4
 
-/Learning with peers, learning from peers!/
+Learning with peers, learning from peers!
 
-/The relationships that you build during the process/\\
-/are also important/
+The relationships that you build during the process\\
+are also important
 
-/We recognise the value of those connections/
+We recognise the value of those connections
 
-/We realise that it’s a process in us/
+We realise that it’s a process in us
 
-/A great experience, because we allow\\
-/so much freedom and so much openness/
+A great experience, because we allow\\
+so much freedom and so much openness
 
-/And a great learning experience/
+And a great learning experience
 
-/It’s really nice, the atmosphere,/
+It’s really nice, the atmosphere,
 
-/the relationships,/
+the relationships,
 
-/and the mutual respect we have for each another,/
+and the mutual respect we have for each another,
 
-/and appreciation,/
+and appreciation,
 
-/And everyone is welcome.../
+And everyone is welcome...
 #+end_quote
 
 * Emacs
