@@ -180,7 +180,7 @@ emacs Home.org &
 
 *③ Find another file*
 
-Open the file =keys.md= for a quick introduction to some of the keys
+Open the file [[https://github.com/PeeragogyLabs/PeeragogyORG/wiki/keys][=keys.md=]] for a quick introduction to some of the keys
 that you use in Emacs.  To do this, type *Control* + *x*, followed by
 *Control* + *f*, followed by =keys.md= and then *Return*.  You’ll come back
 here when you’re done.
