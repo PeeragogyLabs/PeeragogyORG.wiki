@@ -285,7 +285,7 @@ appropriately.
 
 The first time you open one of these files a message will pop up
 asking you if you want to accept some possibly-unsafe settings.  Don’t
-worry, it’s fine.  Hit =!= to confirm this once and for all.
+worry, it’s fine.  Hit *!* to confirm this once and for all.
 
 Now you can run commands like *M-x* org-roam-find-file *RET*.
 
@@ -305,7 +305,7 @@ You can eval these with *M-x* eval-buffer *RET* again, or mark the
 appropriate region and run *M-x* eval-region *RET*.
 
 From here on I’ll assume you have these bindings available.  So, try
-*C-c* =n= =f= to find one of the files.  Let’s have a look at =scrapbook.org=
+*C-c n f* to find one of the files.  Let’s have a look at =scrapbook.org=
 (which just shows up as “Scrapbook” on the Org Roam file list).
 
 * Anatomy of an Org Mode buffer
@@ -379,12 +379,12 @@ you do that for both of the top-level expressions above, you can then
 run *C-c* R to browse all the TODO items in something called the Org
 Agenda.
 
-In the Org Agenda window if you hit =E=, you’ll see some text expanding
+In the Org Agenda window if you hit *E*, you’ll see some text expanding
 on the TODO items.
 
 * ‘Next Steps’ for the Peeragogy project
 
 One of the benefits of using Org Mode is that it allows us to keep
 track of all our next steps in an organised way.  We already made an
-attempt to do that in our “[[https://dl.acm.org/doi/10.5555/3124497.3124531][Patterns of Peeragogy]]” paper, but Org Mode
-can help us keep the patterns up to date.
+attempt to do that in our “[[https://dl.acm.org/doi/10.5555/3124497.3124531][Patterns of Peeragogy]]” paper — but now Org
+Mode can help us keep the next steps and patterns up to date.
