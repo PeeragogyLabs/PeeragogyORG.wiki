@@ -223,7 +223,7 @@ file /inside your terminal/:
 emacs -nw Home.org 
 #+end_src
 
-In step ④, you could have run *M-x shell RET* to create a shell buffer
+In step ④, you could have run *M-x* shell *RET* to create a shell buffer
 inside Emacs, and evaluated the git commands from that buffer.  That
 way, you wouldn’t have had to quit Emacs to make your commit.
 
