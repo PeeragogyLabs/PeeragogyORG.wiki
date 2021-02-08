@@ -54,7 +54,7 @@ contributing using tools and methods that are familiar to them.
 
 So, if there are other tools you like better, feel free to use those
 instead!  Some further information about the various ways to
-participate in the Peeragogy is [[https://github.com/Peeragogy/peeragogy-handbook/wiki/Quickstart-guide][here]].
+participate in the Peeragogy project is [[https://github.com/Peeragogy/peeragogy-handbook/wiki/Quickstart-guide][here]].
 
 * Emacs
 
