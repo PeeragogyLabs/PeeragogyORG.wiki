@@ -1,15 +1,21 @@
 To navigate to the end of the page you should type
-<kbd>Meta</kbd>-<kbd>x</kbd> <kbd>></kbd>.
+<kbd>Meta</kbd>-<kbd>></kbd>.
 
 OK, this is getting a bit *Meta*... I mean, your keyboard probably
 doesn’t actually have a Meta key on it.  Nevertheless if you try
-<kbd>Alt</kbd>-<kbd>x</kbd> <kbd>></kbd> (that’s <kbd>Alt</kbd> and
-<kbd>x</kbd> together, followed by <kbd>Shift</kbd> and <kbd>.</kbd>
-together) you should see the cursor move to the end of the file.
+<kbd>Alt</kbd>-<kbd>></kbd> (that’s <kbd>Alt</kbd> and <kbd>Shift</kbd> and <kbd>.</kbd>
+all pressed together at the same time, otherwise known as a “keyboard chord”)
+then you should see the cursor move to the end of the file.
 
-Similarly, <kbd>Alt</kbd>-<kbd>x</kbd> <kbd><</kbd> should move you to
+Similarly, <kbd>Alt</kbd>-<kbd><</kbd> should move you to
 the beginning.
 
-So why did I say <kbd>Meta</kbd>-<kbd>x</kbd>?  (Or **M-x** for
-short?)  Well, to make it short, Emacs is old — so old that the
+So why did I say <kbd>Meta</kbd>   Well, to make it short, Emacs is old — so old that the
 keyboards *did* have Meta keys back then.
+
+Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for short) is your window
+to a whole world of commands.  I’ll leave my introduction to Emacs keys there, stopping with
+a few choice examples:
+
+|<kbd>M</kbd>-<kbd>x</kbd> help-with-tutorial <kbd>RET</kbd>| more guidance|
+|<kbd>C</kbd>-<kbd>g</kbd> | Stop entering a command (C stands for Control)|
