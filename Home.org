@@ -6,7 +6,7 @@ A guide for the confused, the not-so-confused, as well as for fully enlightened 
 
 * Peeragogy
 
-#+begin_verse
+#+begin_quote
 You can make things together,
 and make things happen together.
 /You can achieve more when you think together./
@@ -35,7 +35,7 @@ the relationships,/
 /and the mutual respect we have for each another,/
 /and appreciation,
 And everyone is welcome.../
-#+end_verse
+#+end_quote
 
 * Emacs
 
