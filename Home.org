@@ -2,7 +2,7 @@
 
 Welcome to the PeeragogyORG wiki!
 
-A guide for the confused, the not-so-confused, as well as fully enlightened beings!
+A guide for the confused, the not-so-confused, and fully enlightened beings!
 
 * Peeragogy
 
@@ -48,9 +48,10 @@ that’s what we’ll be doing together.
 * Org Mode
 
 /Org mode/ is a ‘mode’ of Emacs that is used for organising things!  You
-can use it to organise things as an outline, or as an agenda, or in a
-wiki and probably some other ways that I forgot.  Once things are
-organised, it’s much easier to work with them, don’t you agree?
+can use it to organise things into an outline, or into an agenda, or
+into a wiki — and probably in some other ways that I forgot.  Once
+things are organised, it’s much easier to work with them, don’t you
+agree?
 
 * Quick demo
 
