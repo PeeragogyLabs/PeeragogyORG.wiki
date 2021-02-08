@@ -93,8 +93,8 @@ Yes, this file — if you look at its original source format — is an ‘Org mo
 
 Now it’s your turn to edit it.  We will break that down into a few
 steps.  Feel free to take as many breaks as you need as you go through
-this — and do reach out if you get stuck!  My email addres is /joseph
-corneli/ at /hyperreal enterprises/.
+this — and do reach out if you get stuck!  My email addres is /joseph =.=
+corneli/ at /hyperreal =.= enterprises/.
 
 * Install Emacs
 
