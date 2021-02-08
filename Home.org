@@ -74,7 +74,9 @@ Now it’s your turn to edit it.  We will break that down into a few steps.
 
 * Install Emacs
 
-Do you already have Emacs installed?  If so you can skip ahead.
+#+begin_quote
+*Do you already have Emacs installed?*  If so you can skip ahead.
+#+end_quote
 
 Otherwise, how you install Emacs depends on your computer’s operating
 system — and also to some extent on your own background with text
@@ -93,8 +95,10 @@ cool kids are doing it.
 
 * Install Org mode
 
-Actually, you can skip this step — ever since 2006, Emacs comes with
-Org mode pre-installed!
+#+begin_quote
+You can skip this step — ever since 2006, Emacs comes with Org mode
+pre-installed!
+#+end_quote
 
 * Install Git
 
@@ -103,9 +107,9 @@ Org mode pre-installed!
 an insult to your intelligence, even if sometimes it might feel that
 way.  In short, with some experiece Git makes it relatively easy for
 people to work together on collections of files.
-#+end_quote
 
-Do you already have Git installed? If so you can skip ahead.
+*Do you already have Git installed?* If so you can skip ahead.
+#+end_quote
 
 If not, Git is again in your package manager if you are on a GNU/Linux
 based system, and pointers for other systems are available [[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git][here]].
