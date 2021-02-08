@@ -2,7 +2,7 @@
 
 Welcome to the PeeragogyORG wiki!
 
-A guide for the confused, the not-so-confused, and — last but not least — for fully enlightened beings!
+A guide for the confused, the not-so-confused, as well as fully enlightened beings!
 
 * Peeragogy
 
@@ -67,3 +67,84 @@ Org mode inside Emacs:
 #+CAPTION: ‘Demonstrate editing inside Emacs’
 #+NAME:   fig:org-mode-screenshot
 [[screenshot.png]]
+
+Yes, this file is an ‘Org mode’ file!  Now it’s your turn.
+
+* Install Emacs
+
+Do you already have Emacs installed?  If so you can skip ahead.
+
+Otherwise, how you install Emacs depends on your computer’s operating
+system — and also to some extent on your own background with text
+editors.
+
+- If your operating system is GNU/Linux or BSD, Emacs is probably available through your package manager. You can try:
+ - On Debian-based systems :: =apt-get install emacs=
+ - On Fedora-based systems :: =yum install emacs=
+ - On Arch-based systems :: =pacman -Sy emacs=
+ - /... and so on and so forth for other such systems./
+- [[https://www.gnu.org/software/emacs/download.html][Here are instructions that give you pointers on how to install GNU Emacs for other operating systems.]]
+
+Alternatively, if you are already familiar with the command-line
+program =vi=, you might want to consider running [[https://github.com/hlissner/doom-emacs/blob/develop/docs/getting_started.org#table-of-contents][Doom Emacs]].  All the
+cool kids are doing it.
+
+* Install Org mode
+
+Actually, you can skip this step — ever since 2006, Emacs comes with
+Org mode pre-installed!
+
+* Install Git
+
+#+begin_quote
+*Wait, what’s Git?* Git is a way to sync files — it is not intended as
+an insult to your intelligence, even if sometimes it might feel that
+way.  In short, with some experiece Git makes it relatively easy for
+people to work together on collections of files.
+#+end_quote
+
+Do you already have Git installed? If so you can skip ahead.
+
+If not, Git is again in your package manager if you are on a GNU/Linux
+based system, and pointers for other systems are available [[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git][here]].
+
+* Exercise
+
+/(From now on, instructions will assume you are using GNU/Linux or MacOS.  Windows users, sorry!  Instructions for you will arrive a bit later.)/
+
+*① Clone this Wiki locally*
+
+#+begin_src 
+git clone https://github.com/PeeragogyLabs/PeeragogyORG.wiki.git
+#+end_src
+
+*② Open this file with Emacs*
+
+#+begin_src 
+cd PeeragogyORG.wiki
+#+end_src
+
+#+begin_src 
+emacs Home.org
+#+end_src
+
+*③ Add your name at the bottom of the page*
+
+To navigate to the end of the page you should type
+<kbd>Meta</kbd>-<kbd>x</kbd> <kbd>></kbd>.
+
+OK, this is getting a bit /Meta/... I mean, your keyboard probably
+doesn’t actually have a Meta key on it.  Nevertheless if you try
+<kbd>Alt</kbd>-<kbd>x</kbd> <kbd>></kbd> (that’s <kbd>Alt</kbd> and
+<kbd>x</kbd> together, followed by <kbd>Shift</kbd> and <kbd>.</kbd>
+together) you should see the cursor move to the end of the file.
+
+Similarly, <kbd>Alt</kbd>-<kbd>x</kbd> <kbd><</kbd> should move you to
+the beginning.
+
+So why did I say <kbd>Meta</kbd>-<kbd>x</kbd>?  (Or M-x for short?)
+
+Well, to make a long story short, Emacs is old.  When it was first
+written, keyboards /did/ have a Meta key on them.  So, rather than
+change the name of the internal command, Emacs just adapted.  Or
+something like that.
