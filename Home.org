@@ -127,22 +127,22 @@ pre-installed!
 #+begin_quote
 *Wait, what’s Git?* Git is a way to sync files — it is not intended as
 an insult to your intelligence, even if sometimes it might feel that
-way.  In short, with some experiece Git makes it relatively easy for
+way.  In short, with some experiece Git makes it (relatively) easy for
 people to work together on collections of files.
 
 *Do you already have Git installed?* If so you can skip ahead.
 #+end_quote
 
-If not, Git is again in your package manager if you are on a GNU/Linux
-based system, and pointers for other systems are available [[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git][here]].
+Git is again in your package manager if you are on a GNU/Linux based
+system, and pointers for other systems are available [[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git][here]].
 
 Once you’ve installed git you should set your user info, as per this
 guide to [[https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup][First-Time Git Setup]].
 
-#+begin_quote
+#+begin_src
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
-#+end_quote
+#+end_src
 
 * Create a Github account
 
@@ -155,7 +155,7 @@ files stored with Git.  [[https://github.com/join][https://github.com/join]] has
 instructions.
 
 *Note:* in the future we will move this to another service, but for now
-this will will get you going.
+Github will help you through the following...
 
 * Exercise
 
