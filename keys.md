@@ -15,7 +15,8 @@ Emacs is *old* — so old that the keyboards *did* have Meta keys on
 them back when it was created.
 
 Anyway, <kbd>Meta</kbd>-<kbd>x</kbd> (or <kbd>M</kbd>-<kbd>x</kbd> for
-short) is your window to a whole world of commands.  I’ll leave my
+short) is your entry-point to a whole world of interactive functions
+that come with Emacs (and also many that don’t!).  I’ll leave my
 introduction to Emacs keys there, stopping with a few choice examples:
 
 | key                                                         | meaning                                                      |
@@ -40,7 +41,10 @@ introduction to Emacs keys there, stopping with a few choice examples:
 | <kbd>C</kbd>-<kbd>w</kbd>                                   | Cut the marked region                                        |
 | <kbd>C</kbd>-<kbd>g</kbd> <kbd>C</kbd>-<kbd>g</kbd>         | Clears the marked region                                     |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                                  |
-| <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer                                 |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>2</kbd>                      | Split the window in two                                      |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>o</kbd>                      | Move the cursor to the other window                          |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>1</kbd>                      | Remove other windows                                         |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer, prompted by name               |
 
 (By the way, Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
 
