@@ -232,7 +232,7 @@ way, you wouldn’t have had to quit Emacs to make your commit.
 * Edit the Emacs initialization file
 
 If you’ve been using Emacs for a while, you may already have an
-initialization file.  It might be called =~/.emacs= or
+initialization file.  This file might be called =~/.emacs= or
 =~/.emacs.d/init.el=.
 
 Open whichever of these two files you prefer (or whichever one already
