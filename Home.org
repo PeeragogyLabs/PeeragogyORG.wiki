@@ -203,6 +203,7 @@ together with all associated claims and causes of action with respect
 to this work to the extent possible under the law.
 
 — Joseph Corneli
+
 — Noorah Alhasan
 #+end_quote
 
@@ -376,6 +377,9 @@ Once again, add this code to your initialization file:
 
 (global-set-key (kbd "C-c R") 'org-scrum-board-peeragogy)
 #+end_src
+
+#+RESULTS:
+: org-scrum-board-peeragogy
 
 or take it for a test-drive by evaluating it with *M-:* or in yet
 another way which I’ll mention now.
