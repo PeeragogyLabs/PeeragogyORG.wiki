@@ -44,4 +44,4 @@ introduction to Emacs keys there, stopping with a few choice examples:
 
 (By the way, Doom Emacs has a rather different set of bindings, so if you’re using that, you can ignore most of what I just said!)
 
-**Anyway, now that you’re finished reading this file you can switch back to the Home.org file.**
+**Anyway, now that you’re finished reading this file you can switch back to the [Home.org](https://github.com/PeeragogyLabs/PeeragogyORG/wiki) file.**
