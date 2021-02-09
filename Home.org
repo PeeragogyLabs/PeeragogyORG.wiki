@@ -236,7 +236,12 @@ initialization file.  This file might be called =~/.emacs= or
 =~/.emacs.d/init.el=.
 
 Open whichever of these two files you prefer (or whichever one already
-exists) and add the following code at the top:
+exists) and add the following code at the top.
+
+#+begin_quote
+Unless you already have code like this in your initialization file, in
+which case you can skip the rest of this step!
+#+end_quote
 
 #+begin_src emacs-lisp
 ;; Get useful error messages if something goes wrong
