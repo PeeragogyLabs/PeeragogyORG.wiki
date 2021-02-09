@@ -126,12 +126,12 @@ pre-installed!
 * Install Git
 
 #+begin_quote
+*Do you already have Git installed?* If so you can skip ahead.
+
 *Wait, what’s Git?* Git is a way to sync files — it is not intended as
 an insult to your intelligence, even if sometimes it might feel that
 way.  In short, with some experiece Git makes it (relatively) easy for
 people to work together on collections of files.
-
-*Do you already have Git installed?* If so you can skip ahead.
 #+end_quote
 
 Git is again in your package manager if you are on a GNU/Linux based
