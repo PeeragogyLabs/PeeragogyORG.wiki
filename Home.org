@@ -426,7 +426,7 @@ to their best effect.
 ** Some words of caution
 
 You can develop bad repetitive strain injury using Emacs if you use it
-badly.  Do yourself a favour and get a good mid-to-top end ergonomic
+badly.  Do yourself a favour and get a mid-to-top-end ergonomic
 keyboard.  My keyboard has served me well, for 20 years at the time of
 writing.
 
