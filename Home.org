@@ -160,7 +160,7 @@ Github will help you through the following...
 
 * Exercise
 
-/(From now on, instructions will assume you are using GNU/Linux or MacOS.  Windows users, sorry!  Instructions for you will arrive a bit later.)/
+/(From now on, these instructions will assume you are using GNU/Linux or MacOS.  Windows users, sorry!  Instructions for you will arrive a bit later.)/
 
 *① Clone this Wiki locally*
 
