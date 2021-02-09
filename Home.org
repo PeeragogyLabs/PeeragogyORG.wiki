@@ -235,13 +235,13 @@ If you’ve been using Emacs for a while, you may already have an
 initialization file.  This file might be called =~/.emacs= or
 =~/.emacs.d/init.el=.
 
+#+begin_quote
+If you already have code like the following in your initialization
+file, then you can skip the rest of this step!
+#+end_quote
+
 Open whichever of these two files you prefer (or whichever one already
 exists) and add the following code at the top.
-
-#+begin_quote
-Unless you already have code like this in your initialization file, in
-which case you can skip the rest of this step!
-#+end_quote
 
 #+begin_src emacs-lisp
 ;; Get useful error messages if something goes wrong
