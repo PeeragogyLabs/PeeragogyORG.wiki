@@ -42,7 +42,7 @@ introduction to Emacs keys there, stopping with a few choice examples:
 | <kbd>C</kbd>-<kbd>g</kbd> <kbd>C</kbd>-<kbd>g</kbd>         | Clears the marked region                                     |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>C</kbd>-<kbd>f</kbd>         | Open a file                                                  |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>2</kbd>                      | Split the window in two                                      |
-| <kbd>C</kbd>-<kbd>x</kbd> <kbd>o</kbd>                      | Move the cursor to the other window                          |
+| <kbd>C</kbd>-<kbd>x</kbd> <kbd>o</kbd>                      | Move the cursor to the next window                           |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>1</kbd>                      | Remove other windows                                         |
 | <kbd>C</kbd>-<kbd>x</kbd> <kbd>b</kbd>                      | Switch to a different buffer, prompted by name               |
 
