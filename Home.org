@@ -438,3 +438,5 @@ writing.
 #+begin_quote
 /“Explanations come to an end somewhere.”/ — Ludwig Wittgenstein
 #+end_quote
+
+[[https://myoctocat.com/assets/images/octocat-share.png]]
