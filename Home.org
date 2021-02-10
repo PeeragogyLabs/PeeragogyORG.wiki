@@ -202,9 +202,7 @@ I hereby waive all copyright and related or neighboring rights
 together with all associated claims and causes of action with respect
 to this work to the extent possible under the law.
 
-— Joseph Corneli
-
-— Noorah Alhasan
+— Joseph Corneli, Noorah Alhasan
 #+end_quote
 
 *④ Save and upload*
@@ -368,8 +366,11 @@ can browse a list of all TODO items from across the /Handbook/ with a
 special command:
 
 Once again, add this code to your initialization file:
+#+begin_src emacs-lisp :results output silent
+(defun org-scrum-board ()
+  (interactive)
+  (org-todo-list "TODO|STARTED|BLOCKED|BACKBURNER|FROZEN|DONE|DEFERRED|WONTFIX"))
 
-#+begin_src emacs-lisp
 (defun org-scrum-board-peeragogy ()
   (interactive)
   (let ((org-agenda-files '("~/PeeragogyORG/src/")))
@@ -377,21 +378,12 @@ Once again, add this code to your initialization file:
 
 (global-set-key (kbd "C-c R") 'org-scrum-board-peeragogy)
 #+end_src
+or, take it for a test-drive by evaluating by placing your cursor on
+the line beginning =#+begin_src= above, and typing *C-c *C-c* (here, short
+for *M-x* org-babel-execute-src-block *RET*).
 
-#+RESULTS:
-: org-scrum-board-peeragogy
-
-or take it for a test-drive by evaluating it with *M-:* or in yet
-another way which I’ll mention now.
-
-** Comment
-
-If you’re looking at this file (=Home.org=) in Emacs, you can evaluate a
-little section of code by placing your cursor just behind the final
-parenthesis in one of the expressions above and pressing *C-x* *C-e*.  If
-you do that for both of the top-level expressions above, you can then
-run *C-c* R to browse all the TODO items in something called the Org
-Agenda.
+You can then run *C-c* *R* to browse all the TODO items in a buffer called
+the Org Agenda.
 
 ** Using the Org Mode Agenda
 
